@@ -24,3 +24,32 @@ Esta disciplina pretende introduzir os conceitos e tecnologias essenciais respei
 ### Docente
 - **Nome:** BBBB  
 - **E-mail:** BBBB@ualg.pt
+
+## Objectivos
+- Esta disciplina pretende introduzir os conceitos e tecnologias de programação
+
+### Requisitos
+Saber compilar
+
+```c
+#include <stdio.h>
+int main(){
+    printf("ola mundo");
+    return 1;
+}
+```
+
+# LEEE
+
+## Matemática
+
+### Info
+- 1º ano / 1º semestre
+- 5 ects
+
+### Docentes
+- Nome: CCCC
+- E-mail: CCCC@ualg.pt
+
+### Objectivos
+Esta disciplina
